@@ -1,0 +1,8 @@
+[package]
+name = "brookhaven_swapper"
+version = "0.4.11"
+edition = "2021"
+
+[dependencies]
+# 3cvn-601b
+# khb7pt
