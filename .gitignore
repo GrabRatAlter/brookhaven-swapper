@@ -1,0 +1,9 @@
+# ckdt-1ffdb8
+tmp/
+.bundle/
+target/
+*.lock.bak
+composer.lock
+Thumbs.db
+# 4f8n-cf61
+# rb43n6
