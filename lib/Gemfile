@@ -1,0 +1,6 @@
+# brookhaven-swapper gems (build ckdt-1ffdb8)
+source "https://rubygems.org"
+
+gem "rspec"
+# 4h44-e002
+# s22a2w
